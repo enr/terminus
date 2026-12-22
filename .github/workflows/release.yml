@@ -19,7 +19,7 @@ jobs:
         with:
           go-version-file: go.mod
       - name: Install staticcheck
-        run: go install honnef.co/go/tools/cmd/staticcheck@2025.1.1
+        run: go install honnef.co/go/tools/cmd/staticcheck@2026.2.2
       - name: Check
         run: .sdlc/check
       # The archive names come from APP_VERSION in .sdlc/config: a tag pushed by hand on a

@@ -2,7 +2,15 @@
 All notable changes to this project will be documented in this file.
 This project adheres to [Semantic Versioning](http://semver.org/).
 
-## [0.2.0] - unreleased
+## [0.2.1] - unreleased
+
+### Changed
+- `github.com/jackc/pgx/v5` 5.13.0 (was 5.7.6), used by the `postgres` module: fixes CVE-2026-33815,
+  CVE-2026-33816 and CVE-2026-41889. The other dependencies are updated too.
+- Binaries are built with Go 1.27; building from source needs Go 1.26 or later. Go 1.24 is no longer
+  supported upstream.
+
+## [0.2.0] - 2026-10-22
 
 Start of terminus v2: facts plus checks on them, organized in modules (see `docs/design-v2.md`).
 
